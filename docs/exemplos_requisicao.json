@@ -1,0 +1,34 @@
+{
+  "risco_alto": {
+    "Tenure": 0, "PreferredLoginDevice": "Mobile Phone", "CityTier": 3, "WarehouseToHome": 22,
+    "PreferredPaymentMode": "Debit Card", "Gender": "Female", "HourSpendOnApp": 3,
+    "NumberOfDeviceRegistered": 3, "PreferedOrderCat": "Fashion", "SatisfactionScore": 5,
+    "MaritalStatus": "Single", "NumberOfAddress": 3, "Complain": 1,
+    "OrderAmountHikeFromlastYear": 20, "CouponUsed": 0, "OrderCount": 1,
+    "DaySinceLastOrder": 0, "CashbackAmount": 186
+  },
+  "risco_medio": {
+    "Tenure": 18, "PreferredLoginDevice": "Mobile Phone", "CityTier": 1, "WarehouseToHome": 16,
+    "PreferredPaymentMode": "Debit Card", "Gender": "Male", "HourSpendOnApp": 4,
+    "NumberOfDeviceRegistered": 4, "PreferedOrderCat": "Mobile Phone", "SatisfactionScore": 5,
+    "MaritalStatus": "Married", "NumberOfAddress": 3, "Complain": 1,
+    "OrderAmountHikeFromlastYear": 14, "CouponUsed": 6, "OrderCount": 8,
+    "DaySinceLastOrder": 2, "CashbackAmount": 151
+  },
+  "risco_baixo": {
+    "Tenure": 13, "PreferredLoginDevice": "Mobile Phone", "CityTier": 3, "WarehouseToHome": 8,
+    "PreferredPaymentMode": "E wallet", "Gender": "Female", "HourSpendOnApp": 2,
+    "NumberOfDeviceRegistered": 3, "PreferedOrderCat": "Laptop & Accessory", "SatisfactionScore": 4,
+    "MaritalStatus": "Married", "NumberOfAddress": 8, "Complain": 0,
+    "OrderAmountHikeFromlastYear": 12, "CouponUsed": 0, "OrderCount": 1,
+    "DaySinceLastOrder": 3, "CashbackAmount": 157
+  },
+  "com_campos_nulos_e_sinonimos": {
+    "Tenure": null, "PreferredLoginDevice": "Phone", "CityTier": 1, "WarehouseToHome": null,
+    "PreferredPaymentMode": "CC", "Gender": "Male", "HourSpendOnApp": null,
+    "NumberOfDeviceRegistered": 4, "PreferedOrderCat": "Mobile", "SatisfactionScore": 2,
+    "MaritalStatus": "Single", "NumberOfAddress": 5, "Complain": 1,
+    "OrderAmountHikeFromlastYear": null, "CouponUsed": null, "OrderCount": 0,
+    "DaySinceLastOrder": null, "CashbackAmount": 120
+  }
+}
