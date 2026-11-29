@@ -1,0 +1,21 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Segredos / IDE
+.env
+.vscode/
+.idea/
+.qodo/
+
+# Sistema
+.DS_Store
+Thumbs.db

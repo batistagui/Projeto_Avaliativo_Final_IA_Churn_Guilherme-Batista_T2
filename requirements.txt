@@ -1,0 +1,13 @@
+# Python 3.12 ou superior
+# Versões testadas (execução completa do notebook + API)
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.13.5
+ipykernel==7.4.0
