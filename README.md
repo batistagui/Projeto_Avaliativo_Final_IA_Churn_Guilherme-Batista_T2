@@ -118,15 +118,20 @@ Base de teste: 1.015 clientes nunca vistos no treino, 168 deles com churn.
 
 ```mermaid
 flowchart LR
-    A[CSV bruto] --> B[Padroniza rótulos<br/>remove duplicadas<br/>remove erros de digitação]
-    B --> C{Split estratificado<br/>80/20}
-    C -->|X_train| D[Pipeline.fit]
-    C -->|X_test| E[Pipeline.predict]
-    subgraph Pipeline [Pipeline salvo em .joblib]
-      P1[padronizar] --> P2[SimpleImputer<br/>mediana/moda] --> P3[cashback_por_pedido] --> P4[ClipadorIQR*] --> P5[OneHot + StandardScaler*] --> P6[SMOTE*<br/>só no fit] --> P7[Modelo]
+    A["CSV bruto"] --> B["Padroniza rótulos, remove duplicadas e erros de digitação"]
+    B --> C{"Split estratificado 80/20"}
+    C -->|X_train| D["pipeline.fit"]
+    C -->|X_test| E["pipeline.predict"]
+    D --> P1
+    E --> P1
+    subgraph PIPE["Pipeline salvo em .joblib"]
+        P1["padronizar"] --> P2["SimpleImputer mediana/moda"]
+        P2 --> P3["cashback_por_pedido"]
+        P3 --> P4["ClipadorIQR - só KNN"]
+        P4 --> P5["OneHot + StandardScaler"]
+        P5 --> P6["SMOTE só no fit - só KNN"]
+        P6 --> P7["Modelo"]
     end
-    D -.-> Pipeline
-    E -.-> Pipeline
 ```
 <sub>* etapas usadas só no KNN. O Random Forest usa `class_weight="balanced"` no lugar do SMOTE.</sub>
 
